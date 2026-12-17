@@ -5,7 +5,7 @@
 		<link>https://s-nt-s.github.io/plan-alquila-sia/pisos.rss</link>
 		<description>Lista de pisos del Plan Alquila y el Plan Sia</description>
 		<language>es-ES</language>
-		<lastBuildDate>Thu, 17 Dec 2026 12:30:31 GMT</lastBuildDate>
+		<lastBuildDate>Thu, 17 Dec 2026 18:56:15 GMT</lastBuildDate>
 		<generator>rfeed v1.1.1</generator>
 		<docs>https://github.com/svpino/rfeed/blob/master/README.md</docs>
 		<item>
@@ -155,10 +155,10 @@
 		<item>
 			<title>1400€ Chamartín</title>
 			<link>https://s-nt-s.github.io/plan-alquila-sia/alq/258020</link>
-			<description>C/ Nicaragua, 9,&lt;br/&gt;4º con ascensor,&lt;br/&gt;89m², 3 🛏,&lt;br/&gt;2 🛀, 0 📷.&lt;br/&gt;alq/258020</description>
-			<pubDate>Fri, 09 Dec 2022 00:00:00 GMT</pubDate>
+			<description>C/ Nicaragua, 9,&lt;br/&gt;4º con ascensor,&lt;br/&gt;89m², 3 🛏,&lt;br/&gt;2 🛀, 3 📷.&lt;br/&gt;alq/258020</description>
+			<pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
 			<category>Chamartín</category>
-			<guid isPermaLink="true">https://s-nt-s.github.io/plan-alquila-sia/alq/258020?2022-12-09</guid>
+			<guid isPermaLink="true">https://s-nt-s.github.io/plan-alquila-sia/alq/258020?2026-12-17</guid>
 		</item>
 		<item>
 			<title>1900€ Arganzuela</title>
@@ -739,10 +739,10 @@
 		<item>
 			<title>1600€ San Sebastián de los Reyes</title>
 			<link>https://s-nt-s.github.io/plan-alquila-sia/alq/277684</link>
-			<description>C/ Alonso Zamora Vicente, 11,&lt;br/&gt;2º con ascensor,&lt;br/&gt;84m², 3 🛏,&lt;br/&gt;2 🛀, 0 📷.&lt;br/&gt;alq/277684</description>
-			<pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+			<description>C/ Alonso Zamora Vicente, 11,&lt;br/&gt;2º con ascensor,&lt;br/&gt;84m², 3 🛏,&lt;br/&gt;2 🛀, 1 📷.&lt;br/&gt;alq/277684</description>
+			<pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
 			<category>San Sebastián de los Reyes</category>
-			<guid isPermaLink="true">https://s-nt-s.github.io/plan-alquila-sia/alq/277684?2026-12-02</guid>
+			<guid isPermaLink="true">https://s-nt-s.github.io/plan-alquila-sia/alq/277684?2026-12-17</guid>
 		</item>
 		<item>
 			<title>875€ Moralzarzal</title>
@@ -903,6 +903,14 @@
 			<pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
 			<category>Latina</category>
 			<guid isPermaLink="true">https://s-nt-s.github.io/plan-alquila-sia/alq/277720?2026-12-17</guid>
+		</item>
+		<item>
+			<title>1500€ Moncloa-Aravaca</title>
+			<link>https://s-nt-s.github.io/plan-alquila-sia/alq/277722</link>
+			<description>Pl. Almuñécar, 4,&lt;br/&gt;Bajo sin ascensor,&lt;br/&gt;53m², 3 🛏,&lt;br/&gt;1 🛀, 1 📷.&lt;br/&gt;alq/277722</description>
+			<pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+			<category>Moncloa-Aravaca</category>
+			<guid isPermaLink="true">https://s-nt-s.github.io/plan-alquila-sia/alq/277722?2026-12-17</guid>
 		</item>
 	</channel>
 </rss>
