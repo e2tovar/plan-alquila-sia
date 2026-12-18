@@ -5,7 +5,7 @@
 		<link>https://s-nt-s.github.io/plan-alquila-sia/pisos.rss</link>
 		<description>Lista de pisos del Plan Alquila y el Plan Sia</description>
 		<language>es-ES</language>
-		<lastBuildDate>Thu, 17 Dec 2026 18:56:15 GMT</lastBuildDate>
+		<lastBuildDate>Fri, 18 Dec 2026 10:33:45 GMT</lastBuildDate>
 		<generator>rfeed v1.1.1</generator>
 		<docs>https://github.com/svpino/rfeed/blob/master/README.md</docs>
 		<item>
@@ -151,14 +151,6 @@
 			<pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
 			<category>Tetuán</category>
 			<guid isPermaLink="true">https://s-nt-s.github.io/plan-alquila-sia/alq/257029?2026-12-03</guid>
-		</item>
-		<item>
-			<title>1400€ Chamartín</title>
-			<link>https://s-nt-s.github.io/plan-alquila-sia/alq/258020</link>
-			<description>C/ Nicaragua, 9,&lt;br/&gt;4º con ascensor,&lt;br/&gt;89m², 3 🛏,&lt;br/&gt;2 🛀, 3 📷.&lt;br/&gt;alq/258020</description>
-			<pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-			<category>Chamartín</category>
-			<guid isPermaLink="true">https://s-nt-s.github.io/plan-alquila-sia/alq/258020?2026-12-17</guid>
 		</item>
 		<item>
 			<title>1900€ Arganzuela</title>
@@ -687,14 +679,6 @@
 			<pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
 			<category>Algete</category>
 			<guid isPermaLink="true">https://s-nt-s.github.io/plan-alquila-sia/alq/277667?2026-11-27</guid>
-		</item>
-		<item>
-			<title>1500€ Collado Villalba</title>
-			<link>https://s-nt-s.github.io/plan-alquila-sia/alq/277672</link>
-			<description>C/ Río Narcea, 2,&lt;br/&gt;2º con ascensor,&lt;br/&gt;84m², 3 🛏,&lt;br/&gt;2 🛀, 1 📷.&lt;br/&gt;alq/277672</description>
-			<pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
-			<category>Collado Villalba</category>
-			<guid isPermaLink="true">https://s-nt-s.github.io/plan-alquila-sia/alq/277672?2026-11-27</guid>
 		</item>
 		<item>
 			<title>1200€ Arganzuela</title>
