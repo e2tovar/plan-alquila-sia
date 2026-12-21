@@ -284,6 +284,7 @@
   {
     "id": 258020,
     "publicado": "2026-12-21",
+    "modificado": "2026-12-21",
     "direccion": "Calle Nicaragua, 9",
     "municipio": "Madrid",
     "distrito": "Chamart\u00edn",
@@ -302,7 +303,11 @@
     "piscina": false,
     "porteria": false,
     "trastero": false,
-    "imgs": []
+    "imgs": [
+      "https://gestiona.comunidad.madrid/gpal_inter/rfRes/org.richfaces.resource.MediaOutputResource.jsf?do=eAFtks1rE0EYxt!GpH600poIolAUPIkwey3Ui2lFFlarRoLG02R23EyYnZnMzCYrxaKCFvSg-HETFPSi1Kt!hKCHguBFUC8i4gdeBE!ObpI2Fvc07LzPO8!ved!Vb1BKNFQuBG3cxYhjEaHFZpsSO3fnzblH0-YQLwCkCgBKRsOujaqqlJxi8fqAvvL24Z!vBRhrQKmLeUJdtYUdLMYR9dqKRk63L1KYIyYs1SixjBvkZ9diwcrn1159fVddeVaAYgBFzK20UMndeJkbz3eiiOq5AEpYkJbswDKMB1AJzQI1RDNFmBT9bhbKI8Ka1UxETreNhf37XJqqfzkG!cufHj!9fXVl1nH4Qw4N0xu8J5O4SfWN1QczE!c!3BqEUnhpsqbbXTp1NTiWa6fdC!NSRwgrTFoUxZcuYkIN6jLaQ9mRU2sQ5WheOrjUHu1hTc!i6AS1LRkeS5WmxjgqF3r2jU26CWjYm3lJM9nmuk6wZ6Jx--PPzJSb5XrdRqcn12!WfjXWjuS2nbv9RMbIJOJ!3fxY8fdnlmcnz9!7kb2cAU71PDh8cKmZGIJDqevMoYgQn0qanLk!uOo2ASnsBlxnRurLAJuXajCNF2v1z19mlo4Pl6pgYXeeMZNoMbEqsa6Q4tiORt9fSKVS53yQwkiggSTYjqRVgC0-jBPJk1j4UORMULdYCttWRrI13-Wmi!WuBd8zlCSaekwQnoTU6w7A1BDMc8idIa5Z5zX55AR1WaC0ZWPem4KdxBm3tH9jU!UXjT4kjg__",
+      "https://gestiona.comunidad.madrid/gpal_inter/rfRes/org.richfaces.resource.MediaOutputResource.jsf?do=eAFtks1rE0EYxt!Gpn600poIolAUPIkwey3Ui2lFFlYrjQSNp8nsuJkwOzOZmU1WikUFLehB8eMmKOhFqVf!CEEPBcGLoF5ExA-8CJ6c3SRNLO5p2Hmfd57f877r36CYaChfCFq4gxHHIkJLjRYldv7Om3OPZswRXgBIFQAUjYY9w6qKlJxi8fqQvvL24Z!vBRirQ7GDeUJdtYVdLMYR9VqKRk53IFKYIyYs1SixjBvkZ9di0crn1159fVdZe1aA8QDGMbfSQjl342VuPN-JIqrnAyhiQZqyDaswEUA5NIvUEM0UYVL0ulkojQirVjMROd0OFvbuc2mq!uXo9y99evz099W1OcfhDzg0zAx5Tydxg-ob6w9mJ-9!uNUPpfDSZE13unRqqn8sVZfdCwtSRwgrTJoUxZcuYkIN6jDaRdmRU2sQ5WhBOrjUHu9iTc!i6BS1TRmeSJWmxjgqF3r2jU25CWjYn3lJM9nWunawb7J---PPzJSb5WbdsNOT6zerv-obx3Lbzt1BImNkEvG!bn6s-Pvl1bmp8!d-ZC9ngNNdD44eXmkkhuBQ6hpzKCLEZ5IGZ-4PrrhNQAq7AdeYkfoywNal6k!jxUbt85fZlZODpSpY2JtnzCRaSqxKrCukOLaj0fcWUqnUOe-nMBJoIAm2I2kVYJsPE0TyJBY-jHMmqFsshW0zI9me73LDxXrXgu8ZShJNPSYIT0LqdfpgagDmOeT2ANds8pp8coK6LFDatDHvTsNu4oxb2ruxqfoLj0Qkjw__",
+      "https://gestiona.comunidad.madrid/gpal_inter/rfRes/org.richfaces.resource.MediaOutputResource.jsf?do=eAFtks1rE0EYxt!GpH600poIolAUPIkwey3Ui2lFFlYrRoLW02R23EyYnZnMzCYrxaKCFvSg-HETFPSi1Kt!hKCHguBFUC8i4gdeBE!ObpImLe5p2Hmfd57f875r36GUaKhcDFq4gxHHIkKLjRYldu7u2!OPp80RXgBIFQCUjIY9w6qqlJxi8eaQvvru0d8fBRhbglIH84S6agu7WIwj6rUUjZzuQKQwR0xYqlFiGTfIz67FgpUvrr!-9r66-rwAxQCKmFtpoZK78TI3nu9EEdVzAZSwIE3ZhhUYD6ASmgVqiGaKMCl63SyUR4Q1q5mInG4HC3v3uTRVmzn6!cufnzz7c2111nH4Aw4N00Pe00ncoPrm2sOZiQcfb!dDKbwyWdOdLp266h!LtZp7YV7qCGGFSZOi-PIlTKhBHUa7KDtyag2iHM1LB5fa412s6TkcnaK2KcMTqdLUGEflQs--sUk3AQ37My9pJtta1w72TSzd-fQrM-VmuVE37PT0xq3a76X1Y7lt5-4gkTEyifhfNz9W!MPZldnJC!d!Zi9ngFNdD44eXm4khuBQ6jpzKCLEZ5IGZ-4PrrpNQAq7AdeZkfoKwNal6k!j5Xr9y9eZ5ZODpSpY2JtnzCRaTKxKrCukOLaj0fcWUqnUOe-nMBJoIAm2I2kVYJsP40TyJBY-FDkT1C2WwraZkWzPd7nhYr1nwfcMJYmmHhOEJyH1On0wNQDzHHJ7gGs2eE0-OUFdFiht2ph3p2A3ccYt7d3YVP0DkUokkA__"
+    ]
   },
   {
     "id": 261192,
@@ -2846,6 +2851,80 @@
     "trastero": false,
     "imgs": [
       "https://gestiona.comunidad.madrid/gpal_inter/rfRes/org.richfaces.resource.MediaOutputResource.jsf?do=eAFtks1rE0EYxt!Gpn600poIolAUPIkwey3Ui2lFFrZWjASNp8nsuJkwOzOZmU1WikUFLehB8eMmKOhFqVf!CEEPBcGLoF5ExA-8CJ6c3SRNLO5p2Hmfd57f877r36CYaChfCFq4gxHHIkLLjRYldv7Om3OPZswRXgBIFQAUjYY9w6qKlJxi8fqQvvL24Z!vBRirQ7GDeUJdtYVdLMYR9VqKRk53IFKYIyYs1SixjBvkZ9di0crn1159fVdZe1aA8QDGMbfSQjl342VuPN-JIqrnAyhiQZqyDaswEUA5NIvUEM0UYVL0ulkojQirVjMROd0OFvbuc2mq!uXo9y99evz099W1OcfhDzg0zAx5TyVxg-ob6w9mJ-9!uNUPpfDSZE13unRqqn8sVZfcCwtSRwgrTJoUxZcuYkIN6jDaRdmRU2sQ5WhBOrjUHu9iTc!iaInapgxPpEpTYxyVCz37xqbcBDTsz7ykmWxrXTvYN1m!!fFnZsrNcrNu2OnJ9ZvVX!WNY7lt5-4gkTEyifhfNz9W!P2Z1bmp8!d-ZC9ngNNdD44eXmkkhuBQ6hpzKCLEp5MGZ-4PrrhNQAq7AdeYkfoywNal6k!jxUbt85fZlZODpSpY2JtnzCRaTqxKrCukOLaj0fcWUqnUOe-nMBJoIAm2I2kVYJsPE0TyJBY-jHMmqFsshW0zI9me73LDxXrXgu8ZShJNPSYIT0LqdfpgagDmOeT2ANds8pp8coK6LFDatDHvTsNu4oxb2ruxqfoLhSYkig__"
+    ]
+  },
+  {
+    "id": 277731,
+    "publicado": "2026-12-21",
+    "direccion": "Calle Hermanos Garc\u00eda Noblejas, 135",
+    "municipio": "Madrid",
+    "distrito": "San Blas-Canillejas",
+    "planta": 6,
+    "precio": 1480,
+    "metros": 82,
+    "dormitorios": 3,
+    "aseos": 1,
+    "cee": "E",
+    "mascotas": false,
+    "amueblada": false,
+    "ascensor": true,
+    "calefacion": true,
+    "garaje": false,
+    "adaptada": false,
+    "piscina": false,
+    "porteria": false,
+    "trastero": false,
+    "imgs": [
+      "https://gestiona.comunidad.madrid/gpal_inter/rfRes/org.richfaces.resource.MediaOutputResource.jsf?do=eAFtks1rE0EYxt-uTf1opTURRKEoeBJh9lqoF9OKLMRWjASNp8lk3EyYnZnMzCYrxaKCFvSg-HETFPSi1Kt!hKCHguBFUC8i4gdeBE!ObjZNLO5p2Hmfd57f877r36AQayhdqLRxFyOORYiWG21K7PydN-cezZgj3ANIFAAUjIY9w6qylJxi8fqQvvL24Z!vHozVodDFPKau2sIuFuGQ-m1FQ6c7ECrMEROWahRbxg0K0muxaOXza6--viuvPfNgvALjmFtpoZS58VM3fuBEIdXzFShgQVqyA6swUYFS0yxSQzRThEnR72ahOCKsWs1E6HQ7WLN!n0kT9S9H3r!46fHT31fX5hxHMODQMDPkXYqjBtU31h!MTt7!cCsPxXtp0qY7XTo1lR-L1SX3woLUIcIKkxZF0aWLmFCDuoz2UHrk1BpEOVqQDi6xx3tY07M4PEVtSzZPJEpTYxyVCz39xqbcBDTsT70kqWxrXaeyb7J---PP1JSb5WbdsNOT6zerv-obxzLbzt1BIiNkYvG!bkGk-Pszq3NT5-!9SF9OAad7Phw9vNKIDcFNqWvMoYgmPh03OHN!cNltAlLYDbjGjNSXAbYuVT6NFxu1z19mV04OlsqzsDfLmEm0HFsVW1dIcWRHo-8vpFKJc56nMBJoRRJsR9LyYFsAE0TyOBIBjHMmqFsshW0rJdme7XLDxXrXQuAbSmJNfSYIj5vU7-ZgagDmO-TOANds8ppscoK6LFDSshHvTcNu4oxb2r-xifoLhywkiw__"
+    ]
+  },
+  {
+    "id": 277732,
+    "publicado": "2026-12-21",
+    "direccion": "Calle Corredera Baja San Pablo, 21",
+    "municipio": "Madrid",
+    "distrito": "Centro",
+    "planta": 3,
+    "precio": 1050,
+    "metros": 26,
+    "dormitorios": 1,
+    "aseos": 1,
+    "cee": "E",
+    "mascotas": false,
+    "amueblada": true,
+    "ascensor": false,
+    "calefacion": false,
+    "garaje": false,
+    "adaptada": false,
+    "piscina": false,
+    "porteria": false,
+    "trastero": false,
+    "imgs": [
+      "https://gestiona.comunidad.madrid/gpal_inter/rfRes/org.richfaces.resource.MediaOutputResource.jsf?do=eAFtks1rE0EYxt!GpH600poIolAUPIkwey3Ui2lFFqIRI0HjaTI7bibMzkxmZpOVYlFBC3pQ!LgJCnpR6tU!QtBDQfAiqBcR8QMvgidnk02TFvc07LzPO8!ved-171CINZQuVtq4ixHHIkTVZpsSu3D37fnHs-YIzwEkCgAKRsOeUVVZSk6xeHNIX3336O-PHEw0oNDFPKau2sIuFuGQem1FQ6c7ECrMEROWahRbxg3y02uxZOWL66-!vS-vPs9BvgJ5zK20UOq78VI3nu9EIdULFShgQVqyAyswWYFSYJaoIZopwqQYdLNQHBPWrGYidLodLBjc96WJ2syR9S9-fvLsz7XVecfhDzk0zI54T8dRk-qbaw!nph58vJ2Fkntl0qY7XTp1lR2Ltap7YVHqEGGFSYui6PIlTKhBXUZ7KD1yag2iHC1KB5fY4z2s6TkcnqK2JYMTidLUGEflQk-!iWk3AQ37Uy9JKtta16nsm2rc-fQrNeVmuVE36vT0xq3a78b6sb5t5-4gkREysfhfNz9S!MPZlfnpC!d!pi-ngDM9D44eXm7GhuBA6jpzKCLAZ-ImZ-4PLrtNQAq7AdeZkfoKwNalyqbxcr3-5evc8snhUuUs7O1nzCSqxlbF1hVSHNnx6AcLqVTinGcpjAVakQTbsbRysM2HSSJ5HAkf8pwJ6hZLYdtKSbb3d7npYr1nwfcMJbGmHhOExwH1uhmYGoJ5DrkzxDUbvKY!OUFdFihp2Yj3ZmA3ccYtHdzYRP0DiTIkjA__"
+    ]
+  },
+  {
+    "id": 277733,
+    "publicado": "2026-12-21",
+    "direccion": "Plaza Piqueras, 2",
+    "municipio": "Rozas de Madrid, Las",
+    "planta": 1,
+    "precio": 1800,
+    "metros": 110,
+    "dormitorios": 2,
+    "aseos": 2,
+    "cee": "D",
+    "mascotas": false,
+    "amueblada": false,
+    "ascensor": true,
+    "calefacion": true,
+    "garaje": false,
+    "adaptada": false,
+    "piscina": false,
+    "porteria": true,
+    "trastero": false,
+    "imgs": [
+      "https://gestiona.comunidad.madrid/gpal_inter/rfRes/org.richfaces.resource.MediaOutputResource.jsf?do=eAFtks1rE0EYxt-uTf1opTURRKEoeBJh9lqoF9OKLERbjASNp8nsuJkwOzOZmU1WikUFLehB8eMmKOhFqVf!CEEPBcGLoF5ExA-8CJ6cTTZNLO5p2Hmfd57f877r36CQaChdqLRwByOORYSWGi1K7PydN-cezZgj3ANIFQAUjIY9w6qylJxi8fqQvvL24Z!vHozVodDBPKGu2sIuFuOI-i1FI6c7ECnMEROWapRYxg0KsmuxaOXza6--viuvPfNgvALjmFtpodRz42du!MCJIqrnK1DAgjRlG1ZhogKl0CxSQzRThEnR72ahOCKsWs1E5HQ7WNi!70lT9S9H3r!46fHT31fX5hxHMODQMDPkPZ3EDapvrD-Ynbz!4VYeivfSZE13unRqKj8Wq8vuhQWpI4QVJk2K4ksXMaEGdRjtouzIqTWIcrQgHVxqj3expmdxdIrapgxPpEpTYxyVCz37xqbcBDTsz7ykmWxrXbuyb7J---PPzJSb5WbdsNOT6zerv-obx3q2nbuDRMbIJOJ!3YJY8fdnVuemzt!7kb2cAU53fTh6eKWRGIJDqWvMoYgQLycNztwfXHabgBR2A64xI!VlgK1LlU!jxUbt85fZlZODpfIs7O1lzCRaSqxKrCukOLaj0fcXUqnUOc9TGAm0Igm2I2l5sC2ACSJ5EosAxjkT1C2WwraZkWzv7XLDxXrXQuAbShJNfSYIT0Lqd3IwNQDzHXJ7gGs2eU1vcoK6LFDatDHvTsNu4oxb2r-xqfoLizgkjQ__"
     ]
   }
 ]
