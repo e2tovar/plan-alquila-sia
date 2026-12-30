@@ -5,7 +5,7 @@
 		<link>https://s-nt-s.github.io/plan-alquila-sia/pisos.rss</link>
 		<description>Lista de pisos del Plan Alquila y el Plan Sia</description>
 		<language>es-ES</language>
-		<lastBuildDate>Wed, 30 Dec 2026 13:48:46 GMT</lastBuildDate>
+		<lastBuildDate>Wed, 30 Dec 2026 20:39:04 GMT</lastBuildDate>
 		<generator>rfeed v1.1.1</generator>
 		<docs>https://github.com/svpino/rfeed/blob/master/README.md</docs>
 		<item>
@@ -247,6 +247,14 @@
 			<pubDate>Wed, 23 Sep 2026 00:00:00 GMT</pubDate>
 			<category>Alcobendas</category>
 			<guid isPermaLink="true">https://s-nt-s.github.io/plan-alquila-sia/alq/273069?2026-09-23</guid>
+		</item>
+		<item>
+			<title>1100€ Villaverde</title>
+			<link>https://s-nt-s.github.io/plan-alquila-sia/alq/273685</link>
+			<description>C/ Pan y Toros, 33,&lt;br/&gt;2º con ascensor,&lt;br/&gt;73m², 4 🛏,&lt;br/&gt;2 🛀, 1 📷.&lt;br/&gt;alq/273685</description>
+			<pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+			<category>Villaverde</category>
+			<guid isPermaLink="true">https://s-nt-s.github.io/plan-alquila-sia/alq/273685?2026-12-30</guid>
 		</item>
 		<item>
 			<title>950€ Casarrubuelos</title>
@@ -855,6 +863,14 @@
 			<pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
 			<category>Puente de Vallecas</category>
 			<guid isPermaLink="true">https://s-nt-s.github.io/plan-alquila-sia/alq/277728?2026-12-21</guid>
+		</item>
+		<item>
+			<title>1900€ Chamartín</title>
+			<link>https://s-nt-s.github.io/plan-alquila-sia/alq/277729</link>
+			<description>C/ Pablo Luna, 10,&lt;br/&gt;2º con ascensor,&lt;br/&gt;54m², 2 🛏,&lt;br/&gt;1 🛀, 0 📷.&lt;br/&gt;alq/277729</description>
+			<pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+			<category>Chamartín</category>
+			<guid isPermaLink="true">https://s-nt-s.github.io/plan-alquila-sia/alq/277729?2026-12-30</guid>
 		</item>
 		<item>
 			<title>1400€ Centro</title>
